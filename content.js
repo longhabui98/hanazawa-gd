@@ -193,7 +193,7 @@ const CONTENT = {
     rows: [
       ['Email:', 'longhabui98@gmail.com', 'mailto:longhabui98@gmail.com'],
       ['Phone Number:', '+84 90 620 8815', 'tel:+84906208815'],
-      ['LinkedIn:', 'linkedin.com/in/long-ha-bui-961973204', 'https://www.linkedin.com/in/long-ha-bui-961973204/'],
+      ['LinkedIn:', 'linkedin.com/in/long-ha-bui', 'https://www.linkedin.com/in/long-ha-bui/'],
       ['Facebook:', 'facebook.com/long.ha.bui', 'https://www.facebook.com/long.ha.bui/'],
       ['Instagram:', 'instagram.com/longhabui', 'https://www.instagram.com/longhabui/'],
       ['Itch.io:', 'hanazawa-gd.itch.io', 'https://hanazawa-gd.itch.io/']
