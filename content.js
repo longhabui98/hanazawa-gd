@@ -47,7 +47,7 @@ const CONTENT = {
       ['Tools:', 'Microsoft Office, Figma, Unity Engine Editor, Unreal Engine Editor, Godot Engine, Photoshop, DaVinci Resolve'],
       ['Languages:', 'English, Vietnamese, Japanese']
     ],
-    photoLink: { label: 'At-the-office.PNG', image: './asset/office.jpg', caption: 'At the office' }
+    photoLink: { label: 'At-the-office.PNG', image: './asset/office.JPG', caption: 'At the office' }
   },
 
   projectsHeading: 'PROJECTS',
